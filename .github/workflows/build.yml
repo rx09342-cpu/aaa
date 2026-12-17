@@ -21,4 +21,4 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: ambience-music-jar
-          path: proj/ambience-music/build/l
+          path: proj/ambience-music/build/libs
